@@ -1,0 +1,32 @@
+.container {
+  width: 70%;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+}
+
+button {
+  padding: 8px 15px;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background-color: blueviolet;
+}
+
+th,
+td {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+  color:rgb(0, 255, 238);
+}
